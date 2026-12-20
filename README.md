@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=DM+Serif+Display&size=24&duration=3200&pause=1400&color=F3EAF3&center=true&vCenter=true&width=640&lines=Euphoria+in+Utopia.;Building+Sh1nne-Tools+for+Windows+11.;Rust+%C2%B7+Python+%C2%B7+Laravel.;Tools+for+people+who+play+games." alt="Euphoria in Utopia. Building Sh1nne-Tools for Windows 11. Rust · Python · Laravel. Tools for people who play games.">
+  <img src="https://readme-typing-svg.demolab.com/?font=DM+Serif+Display&size=24&duration=3200&pause=1400&color=F3EAF3&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Sh1nne.;Building+tools+I+actually+want+to+use.;Gamer+first%2C+developer+second.;Somewhere%2C+still+chasing+utopia." alt="Hi, I'm Sh1nne. Building tools I actually want to use. Gamer first, developer second. Somewhere, still chasing utopia.">
 </p>
 
 <p align="center">
-  I build tools for Windows and the people who game on it — plus the odd web app and Discord bot along the way.
+  <i>Somewhere between dust and starlight.</i>
 </p>
 
 <p align="center">
@@ -21,15 +21,7 @@
 ### ✦ About
 
 ```rust
-struct Sh1nne {
-    handle:    &'static str,
-    motto:     &'static str,
-    builds:    [&'static str; 3],
-    stack:     [&'static str; 4],
-    currently: &'static str,
-}
-
-const ME: Sh1nne = Sh1nne {
+let me = Sh1nne {
     handle:    "M0rph1neee",
     motto:     "Euphoria in Utopia",
     builds:    ["Windows tools", "web apps", "Discord bots"],
