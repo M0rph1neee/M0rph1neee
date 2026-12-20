@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140" role="img" aria-label="…for dust you are and to dust you will return.">
+  <defs>
+    <radialGradient id="fwarm" cx="12%" cy="100%" r="40%">
+      <stop offset="0" stop-color="#78343a" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#78343a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fcool" cx="90%" cy="0%" r="40%">
+      <stop offset="0" stop-color="#5c4696" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#5c4696" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="fround"><rect width="1200" height="140" rx="18"/></clipPath>
+    <style>
+      .dust { fill: #f3eaf3; animation: drift 9s linear infinite; }
+      .d2 { animation-delay: -3s; } .d3 { animation-delay: -6s; }
+      .q { font-family: "DM Serif Display", Georgia, "Times New Roman", serif; font-style: italic; fill: #f3eaf3; fill-opacity: .8; }
+      .c { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; fill: #f3eaf3; fill-opacity: .45; letter-spacing: 4px; }
+      @keyframes drift { 0% { transform: translateY(0); opacity: 0 } 20% { opacity: .8 } 100% { transform: translateY(-40px); opacity: 0 } }
+      @media (prefers-reduced-motion: reduce) { .dust { animation: none; opacity: .4 } }
+    </style>
+  </defs>
+  <g clip-path="url(#fround)">
+    <rect width="1200" height="140" fill="#0d0b10"/>
+    <rect width="1200" height="140" fill="url(#fwarm)"/>
+    <rect width="1200" height="140" fill="url(#fcool)"/>
+    <g>
+      <circle class="dust" cx="80" cy="120" r="1.3"/>
+      <circle class="dust d2" cx="190" cy="110" r="1"/>
+      <circle class="dust d3" cx="310" cy="126" r="1.2"/>
+      <circle class="dust" cx="880" cy="118" r="1"/>
+      <circle class="dust d2" cx="1000" cy="124" r="1.4"/>
+      <circle class="dust d3" cx="1120" cy="112" r="1.1"/>
+      <circle class="dust d2" cx="460" cy="130" r="0.9"/>
+      <circle class="dust d3" cx="740" cy="128" r="0.9"/>
+    </g>
+    <text class="q" x="600" y="70" text-anchor="middle" font-size="24">…for dust you are and to dust you will return.</text>
+    <text class="c" x="600" y="102" text-anchor="middle" font-size="11">GENESIS 3:19</text>
+  </g>
+</svg>
